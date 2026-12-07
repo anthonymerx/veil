@@ -5,7 +5,7 @@ veil is a young project; issues and PRs are welcome.
 ## Setup
 
 ```bash
-git clone https://github.com/antonsoo/veil
+git clone https://github.com/anthonymerx/veil
 cd veil
 uv sync --group dev
 ```

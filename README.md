@@ -6,12 +6,12 @@ surrogates, and restore the originals in the answer — streaming included.
 
 [![PyPI](https://img.shields.io/pypi/v/veil-pii)](https://pypi.org/project/veil-pii/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Live demo](https://img.shields.io/badge/live%20demo-antonsoo.github.io%2Fveil-3f6d69)](https://antonsoo.github.io/veil/)
+[![Live demo](https://img.shields.io/badge/live%20demo-anthonymerx.github.io%2Fveil-3f6d69)](https://anthonymerx.github.io/veil/)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-workbench-ffd21e)](https://huggingface.co/spaces/tonymerx/veil)
 
 ![The web demo: a name, email, phone, and card number masked to surrogates, and a simulated reply restored back to "Hi Jordan Alvarez, thanks — ..."](docs/assets/hero.png)
 
-**[Try the live demo →](https://antonsoo.github.io/veil/)** — runs the
+**[Try the live demo →](https://anthonymerx.github.io/veil/)** — runs the
 real Python package in your browser via [Pyodide](https://pyodide.org),
 nothing leaves the page: its Content-Security-Policy lets it talk to its own
 origin and to the CDN Pyodide is downloaded from, and to nothing else.
@@ -147,7 +147,7 @@ The registry version is **0.4.4**. To use the unreleased corrections documented
 in this repository, install this tested source revision (requires Git):
 
 ```bash
-python -m pip install --force-reinstall "veil-pii @ git+https://github.com/antonsoo/veil.git@ce74b2f1c84b124d703d0f2d9123517963732c27"
+python -m pip install --force-reinstall "veil-pii @ git+https://github.com/anthonymerx/veil.git@ce74b2f1c84b124d703d0f2d9123517963732c27"
 ```
 
 `--force-reinstall` also replaces an existing 0.4.4 installation: the source
@@ -593,7 +593,7 @@ explains what is and is not covered.
 
 ## Web demo
 
-[antonsoo.github.io/veil](https://antonsoo.github.io/veil/) runs the
+[anthonymerx.github.io/veil](https://anthonymerx.github.io/veil/) runs the
 *actual* `veil` Python package in the browser via
 [Pyodide](https://pyodide.org) (loaded from cdn.jsdelivr.net) — the
 `web/scripts/copy-veil-src.mjs` build step bundles `src/veil`'s real
@@ -751,7 +751,7 @@ over-masking fix that followed it.
 ## Development
 
 ```bash
-git clone https://github.com/antonsoo/veil
+git clone https://github.com/anthonymerx/veil
 cd veil
 uv sync --group dev
 uv run pytest          # including Hypothesis property tests
@@ -775,4 +775,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
-<sub>Part of [Officina](https://antonsoo.github.io/officina/), a set of small open-source tools by [Anthony Mercer](https://github.com/antonsoo).</sub>
+<sub>Part of [Officina](https://anthonymerx.github.io/officina/), a set of small open-source tools by [Anthony Mercer](https://github.com/anthonymerx).</sub>

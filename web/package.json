@@ -5,8 +5,8 @@
   "description": "Browser demo of veil (reversible PII masking), running the real Python package via Pyodide.",
   "author": "Anthony Mercer",
   "license": "MIT",
-  "repository": "github:antonsoo/veil",
-  "homepage": "https://antonsoo.github.io/veil/",
+  "repository": "github:anthonymerx/veil",
+  "homepage": "https://anthonymerx.github.io/veil/",
   "type": "module",
   "scripts": {
     "predev": "node scripts/copy-veil-src.mjs",

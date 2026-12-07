@@ -37,7 +37,7 @@ app.innerHTML = `
     <p class="note">
       veil detects emails, phones, cards, and the like by pattern — an
       arbitrary <em>name</em> needs a backend like this one, or an NER
-      model. <a href="https://github.com/antonsoo/veil#features" target="_blank" rel="noreferrer">More in the README →</a>
+      model. <a href="https://github.com/anthonymerx/veil#features" target="_blank" rel="noreferrer">More in the README →</a>
     </p>
 
     <p class="note" id="input-limits">Demo limit: 100,000 characters in the prompt and 10,000 in known names; some symbols count twice. Longer input is rejected, never truncated.</p>
@@ -82,7 +82,7 @@ app.innerHTML = `
   <footer>
     Runs entirely client-side via <a href="https://pyodide.org" target="_blank" rel="noreferrer">Pyodide</a>.
     No prompt, reply, or vault ever leaves this browser tab.
-    <a href="https://github.com/antonsoo/veil" target="_blank" rel="noreferrer">Source on GitHub →</a>
+    <a href="https://github.com/anthonymerx/veil" target="_blank" rel="noreferrer">Source on GitHub →</a>
   </footer>
 `;
 
