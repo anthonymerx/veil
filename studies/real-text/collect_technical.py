@@ -26,7 +26,7 @@ import urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).parent
-USER_AGENT = "veil-study/1.0 (https://github.com/antonsoo/veil)"
+USER_AGENT = "veil-study/1.0 (https://github.com/anthonymerx/veil)"
 
 LOGHUB_COMMIT = "dd61d0952749ee7963bde24220d1be5ede023033"
 LOGHUB_SYSTEMS = (

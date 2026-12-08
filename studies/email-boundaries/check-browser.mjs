@@ -34,7 +34,7 @@ const server = createServer(async (request, response) => {
   } catch { response.writeHead(404); response.end(); }
 });
 // A hosted run checks the same build bytes and workflows against the live site.
-// Example: VEIL_BROWSER_ORIGIN=https://antonsoo.github.io node ...
+// Example: VEIL_BROWSER_ORIGIN=https://anthonymerx.github.io node ...
 const hostedOrigin = process.env.VEIL_BROWSER_ORIGIN;
 if (!hostedOrigin) await new Promise(done => server.listen(0, "127.0.0.1", done));
 const origin = hostedOrigin ? new URL(hostedOrigin).origin : `http://127.0.0.1:${server.address().port}`;
