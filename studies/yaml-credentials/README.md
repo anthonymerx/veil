@@ -171,7 +171,7 @@ workflows restore exactly through the installed CLI and streaming restorer.
 python -m pip install --force-reinstall "veil-pii @ git+https://github.com/antonsoo/veil.git@1b26a1d8ed62638df60ffee9b8d9efb4fd299484"
 ```
 
-The [live browser](https://antonsoo.github.io/veil/) serves all 27 files from
+The [live browser](https://anthonymerx.github.io/veil/) serves all 27 files from
 the clean build with matching bytes. Fresh Chromium/Firefox contexts at
 375/1280 pixels protect both bodies on their first credential operation after
 disconnection, retain both controls and download complete masked/vault data.

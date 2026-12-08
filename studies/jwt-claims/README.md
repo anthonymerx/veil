@@ -158,7 +158,7 @@ GitHub URLs and byte-compared with the clean working tree. The
 The exact tested `web/dist/` from `d739ddc` was published by a normal
 fast-forward `gh-pages` commit, `3ec5b259550638b703c28a8092e7b9c5600dbe06`.
 The [live asset receipt](results/hosted-assets.json) verifies **all 27 build
-files**, fetched back from [the existing demo](https://antonsoo.github.io/veil/),
+files**, fetched back from [the existing demo](https://anthonymerx.github.io/veil/),
 against their local bytes and SHA-256 hashes. No Pages settings or branch
 history were rewritten.
 

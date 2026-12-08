@@ -164,7 +164,7 @@ they do not establish the current hosted demo's bytes or a registry release.
 ## Public source and live demo
 
 The correction is now available from the public source and the
-[live browser](https://antonsoo.github.io/veil/). The
+[live browser](https://anthonymerx.github.io/veil/). The
 [public-source receipt](results/public-source.json) checks the remote revision,
 clean tree and pinned raw bytes for the implementation, regression coverage,
 study and verification artifacts. The
